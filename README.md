@@ -1,3 +1,5 @@
+![Build](https://github.com/honladd-art/ai-level-loader/actions/workflows/build.yml/badge.svg)
+
 # 🚀 AI Level Loader — Мод для Geode (Geometry Dash 2.2)
 
 Мод для **Geometry Dash 2.2 (Geode SDK)**, который позволяет загружать и тестировать уровни, сгенерированные искусственным интеллектом (ИИ) через JSON-файл, включая блоки, порталы и **триггеры** (Move, Color, Pulse, Alpha, Rotate, Shake, Toggle, Spawn)!
