@@ -20,7 +20,6 @@ jobs:
         with:
           sdk: given
           target: Android64
-          bindings-ref: 5129d7d6dc7a1b7d6770a8a422e1b5266bed704e
 
       - name: Upload .geode artifact
         uses: actions/upload-artifact@v4
