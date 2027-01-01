@@ -21,7 +21,6 @@ jobs:
           sdk: given
           target: Android64
           bindings-ref: 761093ae54525edd1ffb291e393fd7e91cacea79
-          configure-args: -DCMAKE_PROJECT_INCLUDE=${{ github.workspace }}/cmake/disable-bindings-unity.cmake
 
       - name: Upload .geode artifact
         uses: actions/upload-artifact@v4
