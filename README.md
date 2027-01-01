@@ -132,3 +132,4 @@ python3 scripts/ai_level_converter.py examples/demo_level.json -o /sdcard/Downlo
 # Или скопировать объекты сразу в буфер обмена Android (для вставки в редакторе по кнопке Paste)
 python3 scripts/ai_level_converter.py examples/demo_level.json --clipboard
 ```
+
